@@ -14,5 +14,4 @@ We have run two experiments that we have found relevant as they express differen
 ![](https://github.com/karimalami7/EGG/blob/master/demo/system_evaluation/exp1.png)
 
 2. we fix size of static graph output of gMark as above, fix number of snapshots to 100 and vary the interval size in the disjunctive historical reachability query: 1, 10, 50, 100.
-![](https://github.com/karimalami7/EGG/blob/master/demo/system_evaluation/exp2.pdf)
-
+![](https://github.com/karimalami7/EGG/blob/master/demo/system_evaluation/exp2.png)
