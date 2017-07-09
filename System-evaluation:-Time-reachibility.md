@@ -8,5 +8,12 @@ We have implemented two solutions for this problem:
 
 NB: we use limited recursion i.e., "a{,10}" instead of "a*" because of the limited performance of the SPARQL in handling regular path queries.
 
+We have run two experiments that we have found relevant as they express difference between the two approaches: 
+
+1. we fix size of static graph output of gMark (100K nodes, 500K edges), fix interval size in the disjunctive historical reachability query (10 snapshots) and vary the number of snapshots.
+
+
+
+2. we fix size of static graph output of gMark as above, fix number of snapshots to 100 and vary the interval size in the disjunctive historical reachability query: 1, 10, 50, 100.
 
 
