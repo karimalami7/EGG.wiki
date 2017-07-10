@@ -1,4 +1,4 @@
-We have studied the time reachibility problem presented in **TimeReach: Historical Reachability Queries on Evolving Graphs**, which consists of asking whether it exists a path between two nodes in a specified interval of time.
+We have studied the time reachibility problem presented in [**TimeReach: Historical Reachability Queries on Evolving Graphs**](http://openproceedings.org/2015/conf/edbt/paper-89.pdf), which consists of asking whether it exists a path between two nodes in a specified interval of time.
 
 We have implemented two solutions for this problem:
 
