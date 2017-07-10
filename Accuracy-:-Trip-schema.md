@@ -12,4 +12,4 @@ The plot below represents the evolution of trainPrice of all train edges, initia
 
 And the plot below shows weather change, where each weather state has a color.
 
-![](https://rawgit.com/karimalami7/EGG/master/demo/trip_output/byobject/0.png)
+![](https://github.com/karimalami7/EGG/blob/master/demo/trip_output/byobject/0.png)
