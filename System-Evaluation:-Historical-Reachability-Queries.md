@@ -1,11 +1,13 @@
 To emphasize the ease of realizing empirical evaluations on top of EGG, we will present a performance comparison
 of approaches for answering historical reachability queries, a problem introduced in the article [**TimeReach: Historical Reachability Queries on Evolving Graphs**](http://openproceedings.org/2015/conf/edbt/paper-89.pdf).
 
-We focus on the _disjunctive semantics_ of historical reachability queries, which asks whether there exists a path between two nodes in a specified interval of time.
+We focus on the _disjunctive semantics_ of historical reachability queries, which asks whether there exists a path between two nodes in a specified interval of time i.e., the query returns yes if there is at least one snapshot in the specified interval where the two nodes are connected.
 
 We have implemented and evaluated the performance of two approaches for solving the aforementioned problem:
 
-1.  based on the work done in the article, called Disjunctive-BFS, which returns yes, if there is at least one snapshot of the specified interval where the nodes are connected. The input graph is in version graph format. This algorithm moves from a node to its successors with testing each time if the path between the two nodes is valid during the specified interval, if not, this path is pruned.
+1. **Disjunctive-BFS** = a simple yet efficient solution based on dynamic programming and detailed in the [TimeReach paper](http://openproceedings.org/2015/conf/edbt/paper-89.pdf).
+Disjunctive-BFS takes as input an evolving graph in a _version graph format_, where each pair of nodes is annotated with the union of intervals where the edge between the two nodes is valid.
+To do so, we easily implemented in EGG the serialization in the version graph format in addition to the standard RDF serialization.
 
 2. querying our RDF output by **SPARQL** script with [Apache Jena](https://jena.apache.org/). As our RDF output consists of named graphs which describes the triples valid in a one snapshot. We specify then the named graphs of the interval, the source subject, the target object and the predicate.
 
