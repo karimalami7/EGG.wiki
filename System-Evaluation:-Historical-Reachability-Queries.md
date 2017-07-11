@@ -8,6 +8,7 @@ We have implemented and evaluated the performance of two approaches for solving 
 1. **Disjunctive-BFS** = a simple yet efficient solution based on dynamic programming and detailed in the [TimeReach paper](http://openproceedings.org/2015/conf/edbt/paper-89.pdf).
 Disjunctive-BFS takes as input an evolving graph in a _version graph format_, where each pair of nodes is annotated with the union of intervals where the edge between the two nodes is valid.
 To do so, we easily implemented in EGG the serialization in the version graph format in addition to the standard RDF serialization.
+The code to realize this additional serialization as well as an example of version graph format can be found in directory TODO.
 
 2. querying our RDF output by **SPARQL** script with [Apache Jena](https://jena.apache.org/). As our RDF output consists of named graphs which describes the triples valid in a one snapshot. We specify then the named graphs of the interval, the source subject, the target object and the predicate.
 
