@@ -1,6 +1,8 @@
-We have studied the time reachability problem presented in [**TimeReach: Historical Reachability Queries on Evolving Graphs**](http://openproceedings.org/2015/conf/edbt/paper-89.pdf), which consists of asking whether it exists a path between two nodes in a specified interval of time.
+To emphasize the ease of realizing empirical evaluations on top of EGG, we will present a performance comparison
+of approaches for answering historical reachability queries, a problem introduced in the article [**TimeReach: Historical Reachability Queries on Evolving Graphs**](http://openproceedings.org/2015/conf/edbt/paper-89.pdf).
+We focus on the disjunctive semantics, which asks whether there exists a path between two nodes in a specified interval of time.
 
-We have implemented two solutions for this problem:
+We have implemented and evaluated the performance of two approaches for solving the aforementioned problem:
 
 1.  based on the work done in the article, called Disjunctive-BFS, which returns yes, if there is at least one snapshot of the specified interval where the nodes are connected. The input graph is in version graph format. This algorithm moves from a node to its successors with testing each time if the path between the two nodes is valid during the specified interval, if not, this path is pruned.
 
