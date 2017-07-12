@@ -16,4 +16,8 @@ We now present plot of evolution of properties throughout the snapshots.
 
 The plot below represents the evolution of trainPrice of all train edges, initially the mean is 60.
 
-![](https://github.com/karimalami7/EGG/blob/master/demo/trip_output/byproperty/trainPrice.png)
+![](https://github.com/karimalami7/EGG/blob/master/demo/trip_output/byproperty/trainPrice.png).
+
+The plot below shows the distribution of weather values throughout the snapshots.
+
+![](https://github.com/karimalami7/EGG/blob/master/demo/trip_output/byproperty/weather.png)
