@@ -1,6 +1,6 @@
 # Dblp schema
 
-We present in this wiki some plots that describe EGG output of the Dblp schema.
+We present in this wiki some plots that describe EGG output of the Dblp schema. More plots are available in [Dblp output repository](https://github.com/karimalami7/EGG/tree/master/demo/dblp_output).
 
 The plot below shows validity of authors. At the beginning, all authors are not valid, and they can't become invalid if they are valid.
 
