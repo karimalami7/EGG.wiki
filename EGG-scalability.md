@@ -13,3 +13,5 @@ First evaluation, we fix the number of snapshots to 100, and vary size of static
 Second evaluation, we fix the size of the static graph to 100000 nodes, and vary the number of snapshots from 10 to 1000.
 
 ![](https://github.com/karimalami7/EGG/blob/master/demo/scalability/size.png)
+
+We can see that the running time is linear compared to the size of static graph or number of snapshots.
