@@ -6,10 +6,10 @@ The plot below represent evolution of the properties of the node hotel "10". We 
 
 ![](https://github.com/karimalami7/EGG/blob/master/demo/trip_output/byobject/10.png)
 
-The plot below represents the evolution of trainPrice of all train edges, initially the mean is 60.
-
-![](https://github.com/karimalami7/EGG/blob/master/demo/trip_output/byproperty/trainPrice.png)
-
 And the plot below shows weather change, where each weather state has a color.
 
 ![](https://github.com/karimalami7/EGG/blob/master/demo/trip_output/byobject/0.png)
+
+The plot below represents the evolution of trainPrice of all train edges, initially the mean is 60.
+
+![](https://github.com/karimalami7/EGG/blob/master/demo/trip_output/byproperty/trainPrice.png)
