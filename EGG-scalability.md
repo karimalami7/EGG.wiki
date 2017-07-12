@@ -1,6 +1,6 @@
 # EGG scalability
 
-In order to evaluate the [scalability](https://github.com/karimalami7/EGG/tree/master/demo/scalability), we have run EGG with several schemas and different size.
+In order to evaluate the [scalability](https://github.com/karimalami7/EGG/tree/master/demo/scalability), we have run EGG with several schemas and different sizes.
 
 We evaluate scalability by 2 parameters, size of the graph gmark and number of snapshots. So, for every schema, we fix the size of static graph in gMark configuration, and vary the number of snapshots in EGG configuration, or, we fix the number of snapshots in EGG configuration, and, we vary the size of the static graph.
 
