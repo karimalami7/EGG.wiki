@@ -9,3 +9,7 @@ The plot below shows validity of authors. At the beginning, all authors are not 
 The plot below shows validity of collaboration between authors, at the beginning, there is no collaboration as no author is valid. And then vary depending on the distribution.
 
 ![](https://github.com/karimalami7/EGG/blob/master/demo/dblp_output/byproperty/validity_coauthor.png) 
+
+This plot shows the evolution of number of publication for every edge coauthor.
+
+![](https://github.com/karimalami7/EGG/blob/master/demo/dblp_output/byproperty/num_publi.png)
