@@ -15,3 +15,5 @@ Second evaluation, we fix the size of the static graph to 100000 nodes, and vary
 ![](https://github.com/karimalami7/EGG/blob/master/demo/scalability/size.png)
 
 We can see that the running time is linear compared to the size of static graph or number of snapshots.
+
+We provide for the user, the possibility to evaluate scalability with other schemas by running the [scalability script](https://github.com/karimalami7/EGG/blob/master/demo/scalability/scalcalc.pl) 
