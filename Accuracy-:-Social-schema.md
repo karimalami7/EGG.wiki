@@ -1,6 +1,6 @@
 # Social schema
 
-We present in this wiki some plots that describe EGG output of the Social schema.
+We present in this wiki some plots that describe EGG output of the Social schema. More plots are available in [Social output repository](https://github.com/karimalami7/EGG/tree/master/demo/social_output).
 
 The plot below shows the validity of friendship. All persons are valid form the first snapshot. Once, two persons become friends, the stay until the last snapshot.
 
