@@ -10,7 +10,7 @@ Disjunctive-BFS takes as input an evolving graph in a _version graph format_, wh
 To do so, we easily implemented in EGG the serialization in the version graph format in addition to the standard RDF serialization.
 The code to realize this additional serialization can be found [here](https://github.com/karimalami7/EGG/blob/master/src/vgcreator.py), and an example of the version graph for [social](https://github.com/karimalami7/EGG/blob/master/demo/social_output/social-vg.txt) schema.
 
-2. querying our RDF output by **SPARQL** script with [Apache Jena](https://jena.apache.org/). As our RDF output consists of named graphs which describes the triples valid in a one snapshot. We specify then the named graphs of the interval, the source subject, the target object and the predicate.
+2. **SPARQL** = our SPARQL implementation on top of [Apache Jena](https://jena.apache.org/). An example of such a SPARQL script is available [here](https://github.com/karimalami7/EGG/blob/master/demo/system_evaluation/His_Reach_social_sparql).
 
 NB: we use limited recursion i.e., "a{,10}" instead of "a*" because of the limited performance of the SPARQL in handling regular path queries.
 
