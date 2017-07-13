@@ -19,16 +19,16 @@ We have run two experiments that we have found relevant as they express differen
 1. we fix size of static graph output of gMark (100K nodes, 500K edges), fix interval size in the disjunctive historical reachability query (10 snapshots) and vary the number of snapshots.
 ![](https://github.com/karimalami7/EGG/blob/master/demo/system_evaluation/exp1.png)
 
-*  Small \# of snapshots (10): SPARQL is on average better than D-BFS for small graphs and has less variance. 
-On the other hand, D-BFS has an important variance: its time depends on the how close are the input nodes.
+*  Small \# of snapshots (10): SPARQL is on average better than Disjunctive-BFS for small graphs and has less variance. 
+On the other hand, Disjunctive-BFS has an important variance: its time depends on the how close are the input nodes.
 
-* Medium \# of snapshots (100): D-BFS still has more variance, but on average is better than SPARQL.
+* Medium \# of snapshots (100): Disjunctive-BFS still has more variance, but on average is better than SPARQL.
 
-* Large \# of snapshots (1000): D-BFS returns in reasonable time, whereas SPARQL gives a java exception (out of memory).
+* Large \# of snapshots (1000): Disjunctive-BFS returns in reasonable time, whereas SPARQL gives a java exception (out of memory).
 
 2. we fix size of static graph output of gMark as above, fix number of snapshots to 100 and vary the interval size in the disjunctive historical reachability query: 1, 10, 50, 100.
 ![](https://github.com/karimalami7/EGG/blob/master/demo/system_evaluation/exp2.png)
 
 * SPARQL needs almost constant time (i.e., has less variance) in the sense that its performance is not affected by the size of the query interval.
 
-* D-BFS tends to give a better time for the queries with large intervals since if two nodes are historically-reachable, there are more chances that this is discovered and output earlier in the algorithm's execution.
+* Disjunctive-BFS tends to give a better time for the queries with large intervals since if two nodes are historically-reachable, there are more chances that this is discovered and output earlier in the algorithm's execution.
