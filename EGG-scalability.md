@@ -8,7 +8,7 @@ Next plots show the scalability informations by running [social](https://github.
 
 First evaluation, we fix the number of snapshots to 100, and vary size of static graph from 100 to 10000000.
 
-![](https://github.com/karimalami7/EGG/blob/master/demo/scalability/interval_social.png)
+
 
 ![](https://github.com/karimalami7/EGG/blob/master/demo/scalability/interval_dblp.png)
 
