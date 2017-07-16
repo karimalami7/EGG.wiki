@@ -10,9 +10,17 @@ First evaluation, we fix the number of snapshots to 100, and vary size of static
 
 ![](https://github.com/karimalami7/EGG/blob/master/demo/scalability/interval_social.png)
 
+![](https://github.com/karimalami7/EGG/blob/master/demo/scalability/interval_dblp.png)
+
+![](https://github.com/karimalami7/EGG/blob/master/demo/scalability/interval_trip.png)
+
 Second evaluation, we fix the size of the static graph to 100000 nodes, and vary the number of snapshots from 10 to 1000.
 
-![](https://github.com/karimalami7/EGG/blob/master/demo/scalability/size_social.png)
+![social](https://github.com/karimalami7/EGG/blob/master/demo/scalability/size_social.png)
+
+![dblp](https://github.com/karimalami7/EGG/blob/master/demo/scalability/size_dblp.png)
+
+![trip](https://github.com/karimalami7/EGG/blob/master/demo/scalability/size_trip.png)
 
 We can see that the running time is linear compared to the size of static graph or number of snapshots.
 
