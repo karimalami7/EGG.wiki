@@ -8,11 +8,11 @@ Next plots show the scalability informations by running [social](https://github.
 
 First evaluation, we fix the number of snapshots to 100, and vary size of static graph from 100 to 10000000.
 
-![](https://github.com/karimalami7/EGG/blob/master/demo/scalability/interval.png)
+![](https://github.com/karimalami7/EGG/blob/master/demo/scalability/interval_social.png)
 
 Second evaluation, we fix the size of the static graph to 100000 nodes, and vary the number of snapshots from 10 to 1000.
 
-![](https://github.com/karimalami7/EGG/blob/master/demo/scalability/size.png)
+![](https://github.com/karimalami7/EGG/blob/master/demo/scalability/size_social.png)
 
 We can see that the running time is linear compared to the size of static graph or number of snapshots.
 
