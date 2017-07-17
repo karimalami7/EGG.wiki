@@ -1,4 +1,4 @@
-# EGG scalability
+# Scalability
 
 In order to evaluate the [scalability](https://github.com/karimalami7/EGG/tree/master/demo/scalability), we have run EGG with several schemas and different sizes.
 
