@@ -13,3 +13,13 @@ The plot below shows validity of collaboration between authors, at the beginning
 This plot shows the evolution of number of publications for every edge coauthor.
 
 ![](https://github.com/karimalami7/EGG/blob/master/demo/dblp_output/byproperty/num_publi.png)
+
+by object
+
+![](https://github.com/karimalami7/EGG/blob/master/demo/dblp_output/byobject/1.png)
+
+![](https://github.com/karimalami7/EGG/blob/master/demo/dblp_output/byobject/11.png)
+
+![](https://github.com/karimalami7/EGG/blob/master/demo/dblp_output/byobject/100.png)
+
+![](https://github.com/karimalami7/EGG/blob/master/demo/dblp_output/byobject/136.png)
