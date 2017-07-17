@@ -1,10 +1,10 @@
 # Scalability
 
-In order to evaluate the [scalability](https://github.com/karimalami7/EGG/tree/master/demo/scalability), we have run EGG with several schemas and different sizes.
+In order to evaluate the [scalability](https://github.com/karimalami7/EGG/tree/master/demo/scalability), we have run EGG with several use cases and different sizes.
 
-We evaluate scalability by 2 input parameters, size of the static graph in [gMark](https://github.com/karimalami7/gmark/tree/gmark_for_egg) and number of snapshots in EGG configuration. So, for every schema, we fix the size of static graph in gMark configuration, and vary the number of snapshots in EGG configuration, or, we fix the number of snapshots, and, we vary the size of the static graph.
+We evaluate scalability by 2 input parameters, size of the static graph in [gMark](https://github.com/karimalami7/gmark/tree/gmark_for_egg) and number of snapshots in EGG configuration. So, for every use case, we fix the size of static graph in gMark configuration, and vary the number of snapshots in EGG configuration, or, we fix the number of snapshots, and, we vary the size of the static graph.
 
-Next plots show the scalability informations by running [social](https://github.com/karimalami7/EGG/tree/master/demo/social), [dblp](https://github.com/karimalami7/EGG/tree/master/demo/dblp) and [trip](https://github.com/karimalami7/EGG/tree/master/demo/trip) schemas, 
+Next plots show the scalability informations by running [social](https://github.com/karimalami7/EGG/tree/master/demo/social), [dblp](https://github.com/karimalami7/EGG/tree/master/demo/dblp) and [trip](https://github.com/karimalami7/EGG/tree/master/demo/trip) use cases, 
 
 First evaluation, we fix the number of snapshots to 100, and vary size of static graph from 100 to 10000000.
 
@@ -24,4 +24,4 @@ Second evaluation, we fix the size of the static graph to 100000 nodes, and vary
 
 We can see that the running time is linear compared to the size of static graph or number of snapshots.
 
-We provide for the user, the possibility to evaluate scalability with other schemas by running the [scalability script](https://github.com/karimalami7/EGG/blob/master/demo/scalability/scalcalc.pl) 
+We provide for the user, the possibility to evaluate scalability with other use cases by running the [scalability script](https://github.com/karimalami7/EGG/blob/master/demo/scalability/scalcalc.pl) 
