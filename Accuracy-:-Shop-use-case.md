@@ -2,7 +2,7 @@
 
 We present in this wiki some plots that describe EGG output of the Shop use case. More plots are available in [Shop output repository](https://github.com/karimalami7/EGG/tree/master/demo/shop_output).
 
-The plots show evolving properties of nodes *Offer* and *Product*.
+The plots below show evolving properties of nodes *Offer* and *Product*.
 
 ![](https://github.com/karimalami7/EGG/blob/master/demo/shop_output/byproperty/validity_Offer.png)
 
