@@ -12,7 +12,7 @@ The code to realize this additional serialization can be found [here](https://gi
 
 2. **SPARQL** = our SPARQL implementation of historical reachability queries on top of [Apache Jena](https://jena.apache.org/). An example of such a SPARQL script is available [here](https://github.com/karimalami7/EGG/blob/master/demo/system_evaluation/His_Reach_social_sparql).
 
-NB: we use limited recursion i.e., "a{,10}" instead of "a*" because of the limited performance of the SPARQL in handling regular path queries.
+NB: we use limited recursion i.e., "a{,10}" instead of "a*" because of the limited performance of SPARQL in handling regular path queries.
 
 We have run two experiments that we have found relevant as they express difference between the two approaches: 
 
