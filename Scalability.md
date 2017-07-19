@@ -5,13 +5,13 @@ In order to evaluate the [scalability](https://github.com/karimalami7/EGG/tree/m
 We evaluate scalability with respect to two parameters: (i) size of the static graph in **gMark** and (ii) number of snapshots in **EGG** configuration. 
 Hence, for every use case, we have two types of scalability experiments:
 
-* fix the size of the static graph in **gMark** configuration and vary the number of snapshots in **EGG** configuration
+* fix the number of snapshots in **EGG** configuration and vary the size of the static graph in **gMark** configuration;
 
-* fix the number of snapshots in **EGG** configuration and vary the size of the static graph in **gMark** configuration.
+* fix the size of the static graph in **gMark** configuration and vary the number of snapshots in **EGG** configuration.
 
 Next plots show the scalability results for the [social](https://github.com/karimalami7/EGG/tree/master/demo/social), [dblp](https://github.com/karimalami7/EGG/tree/master/demo/dblp), and [trip](https://github.com/karimalami7/EGG/tree/master/demo/trip) use cases.
 
-First evaluation, we fix the number of snapshots to 100, and vary size of static graph from 100 to 10000000.
+### Fix the number of snapshots in **EGG** configuration to 100 and vary the size of the static graph in **gMark** from 100 to 10M nodes
 
 ![](https://github.com/karimalami7/EGG/blob/master/demo/scalability/interval_social.png)
 
