@@ -10,15 +10,17 @@ The plot below shows validity of collaboration between authors, at the beginning
 
 ![](https://github.com/karimalami7/EGG/blob/master/demo/dblp_output/byproperty/validity_coauthor.png) 
 
-This plot shows the evolution of number of publications for every edge coauthor.
+The plot below shows the evolution of number of publications for every edge of type *coauthor*.
 
 ![](https://github.com/karimalami7/EGG/blob/master/demo/dblp_output/byproperty/num_publi.png)
 
-by object
+The 2 plots below show the validity of nodes of type *author*.
 
 ![](https://github.com/karimalami7/EGG/blob/master/demo/dblp_output/byobject/1.png)
 
 ![](https://github.com/karimalami7/EGG/blob/master/demo/dblp_output/byobject/11.png)
+
+The 2 plots below show the evolving properties of edges of type *coauthor*. Those edges has 2 evolving properties: validity and # of publications(num_publi)
 
 ![](https://github.com/karimalami7/EGG/blob/master/demo/dblp_output/byobject/100.png)
 
