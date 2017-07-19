@@ -11,7 +11,7 @@ Hence, for every use case, we have two types of scalability experiments:
 
 Next plots show the scalability results for the [social](https://github.com/karimalami7/EGG/tree/master/demo/social), [dblp](https://github.com/karimalami7/EGG/tree/master/demo/dblp), and [trip](https://github.com/karimalami7/EGG/tree/master/demo/trip) use cases.
 
-### Fix the number of snapshots in **EGG** configuration to 100 and vary the size of the static graph in **gMark** from 100 to 10M nodes
+#### Fix the number of snapshots in **EGG** configuration to 100 and vary the size of the static graph in **gMark** from 100 to 10M nodes
 
 ![](https://github.com/karimalami7/EGG/blob/master/demo/scalability/interval_social.png)
 
