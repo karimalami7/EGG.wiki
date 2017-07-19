@@ -1,8 +1,13 @@
 # Scalability
 
-In order to evaluate the [scalability](https://github.com/karimalami7/EGG/tree/master/demo/scalability), we have run EGG with several use cases and different sizes.
+In order to evaluate the [scalability](https://github.com/karimalami7/EGG/tree/master/demo/scalability), we have run **EGG** with several use cases and different sizes.
 
-We evaluate scalability by 2 input parameters, size of the static graph in [gMark](https://github.com/karimalami7/gmark/tree/gmark_for_egg) and number of snapshots in EGG configuration. So, for every use case, we fix the size of static graph in gMark configuration, and vary the number of snapshots in EGG configuration, or, we fix the number of snapshots, and, we vary the size of the static graph.
+We evaluate scalability with respect to two parameters: (i) size of the static graph in **gMark** and (ii) number of snapshots in **EGG** configuration. 
+Hence, for every use case, we have two types of scalability experiments:
+
+* fix the size of the static graph in **gMark** configuration and vary the number of snapshots in **EGG** configuration
+
+* fix the number of snapshots in **EGG** configuration and vary the size of the static graph in **gMark** configuration.
 
 Next plots show the scalability informations by running [social](https://github.com/karimalami7/EGG/tree/master/demo/social), [dblp](https://github.com/karimalami7/EGG/tree/master/demo/dblp) and [trip](https://github.com/karimalami7/EGG/tree/master/demo/trip) use cases, 
 
