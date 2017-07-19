@@ -1,8 +1,7 @@
 # Scalability
 
-In order to evaluate the [scalability](https://github.com/karimalami7/EGG/tree/master/demo/scalability), we have run **EGG** with several use cases and different sizes.
-
-We evaluate scalability with respect to two parameters: size of the static graph in **gMark** and number of snapshots in **EGG** configuration. 
+In order to evaluate the scalability of our generator, we have run **EGG** with several use cases and graphs of increasing sizes.
+More precisely, we evaluate the scalability with respect to two parameters: size of the static graph in the **gMark** configuration and number of graph snapshots in the **EGG** configuration. 
 Hence, for every use case, we have two types of scalability experiments:
 
 * fix the number of snapshots in **EGG** configuration and vary the size of the static graph in **gMark** configuration;
@@ -29,4 +28,5 @@ In all cases, we observe that **EGG** has a **linear time** behavior with respec
 
 ![trip](https://github.com/karimalami7/EGG/blob/master/demo/scalability/size_trip.png)
 
-We provide the possibility to reproduce our scalability results by running the [scalability script](https://github.com/karimalami7/EGG/blob/master/demo/scalability/scalcalc.pl).
+More details about the scalability results presented on this page are available [here](https://github.com/karimalami7/EGG/tree/master/demo/scalability).
+Moreover, we provide the possibility to reproduce our scalability results by running the [scalability script](https://github.com/karimalami7/EGG/blob/master/demo/scalability/scalcalc.pl).
