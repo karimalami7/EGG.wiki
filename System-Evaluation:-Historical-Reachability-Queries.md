@@ -1,7 +1,7 @@
 To emphasize the ease of realizing empirical evaluations on top of **EGG**, we present a performance comparison
 of approaches for answering historical reachability queries, a problem introduced in the article [**TimeReach: Historical Reachability Queries on Evolving Graphs**](http://openproceedings.org/2015/conf/edbt/paper-89.pdf).
 
-We focus on the _disjunctive semantics_ of historical reachability queries, which asks whether there exists a path between two nodes in a specified interval of time i.e., the query returns yes if there is at least one snapshot in the specified interval where the two nodes are connected.
+We focus on the _disjunctive semantics_ of historical reachability queries, which ask whether there exists a path between two nodes in a specified interval of time i.e., the query returns yes if there is at least one snapshot in the specified interval where the two nodes are connected.
 
 We have implemented and evaluated the performance of two approaches for solving the aforementioned problem:
 
