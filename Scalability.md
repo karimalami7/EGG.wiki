@@ -8,7 +8,7 @@ Hence, for every use case, we have two types of scalability experiments:
 
 * fix the size of the static graph in **gMark** configuration and vary the number of snapshots in **EGG** configuration.
 
-Next plots show the scalability results for the [social](https://github.com/karimalami7/EGG/tree/master/demo/social), [dblp](https://github.com/karimalami7/EGG/tree/master/demo/dblp), and [trip](https://github.com/karimalami7/EGG/tree/master/demo/trip) use cases.
+The next plots show the scalability results for the [social](https://github.com/karimalami7/EGG/tree/master/demo/social), [dblp](https://github.com/karimalami7/EGG/tree/master/demo/dblp), and [trip](https://github.com/karimalami7/EGG/tree/master/demo/trip) use cases.
 
 In all cases, we observe that **EGG** has a **linear time** behavior with respect to the studied parameters.
 
