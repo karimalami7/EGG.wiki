@@ -1,4 +1,4 @@
-# Social use case
+# Social Use Case
 
 We present in this wiki some plots that describe EGG output of the Social use case. More plots are available in [Social output repository](https://github.com/karimalami7/EGG/tree/master/demo/social_output).
 
