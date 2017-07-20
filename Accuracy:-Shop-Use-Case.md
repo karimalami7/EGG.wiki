@@ -1,4 +1,4 @@
-# Shop use case
+# Shop Use Case
 
 We present in this wiki some plots that describe EGG output of the Shop use case. More plots are available in [Shop output repository](https://github.com/karimalami7/EGG/tree/master/demo/shop_output).
 
