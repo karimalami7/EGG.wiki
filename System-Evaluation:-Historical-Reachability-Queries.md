@@ -32,3 +32,5 @@ On the other hand, Disjunctive-BFS has an important variance: its time depends o
 * SPARQL needs almost constant time (i.e., has less variance) in the sense that its performance is not affected by the size of the query interval.
 
 * Disjunctive-BFS tends to give a better time for the queries with large intervals since if two nodes are historically-reachable, there are more chances that this is discovered and output earlier in the algorithm's execution.
+
+The experimental results presented on this page have been obtained on a machine with 16 x 2.4 GHz CPU and 64 GB RAM, reporting averages over 10 runs.
