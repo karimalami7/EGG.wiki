@@ -2,7 +2,7 @@
 
 We present some plots that emphasize the accuracy of the **EGG** output for the DBLP use case. More plots are available in the [DBLP output repository](https://github.com/karimalami7/EGG/tree/master/demo/dblp_output).
 
-The plot below shows the validity of authors. At the beginning, all authors are not valid. Once an author becomes valid, he cannot become invalid afterwards.
+The plot below shows the validity of authors. At the beginning, all authors are invalid. Once an author becomes valid, he cannot become invalid afterwards.
 Consequently, the number of valid authors is always increasing throughout the snapshots.
 
 ![](https://github.com/karimalami7/EGG/blob/master/demo/dblp_output/byproperty/validity_author.png)
