@@ -1,4 +1,4 @@
-# Dblp use case
+# DBLP Use Case
 
 We present in this wiki some plots that describe EGG output of the Dblp use case. More plots are available in [Dblp output repository](https://github.com/karimalami7/EGG/tree/master/demo/dblp_output).
 
