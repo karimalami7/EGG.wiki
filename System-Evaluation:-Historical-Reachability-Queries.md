@@ -1,4 +1,4 @@
-To emphasize the ease of realizing empirical evaluations on top of EGG, we will present a performance comparison
+To emphasize the ease of realizing empirical evaluations on top of **EGG**, we will present a performance comparison
 of approaches for answering historical reachability queries, a problem introduced in the article [**TimeReach: Historical Reachability Queries on Evolving Graphs**](http://openproceedings.org/2015/conf/edbt/paper-89.pdf).
 
 We focus on the _disjunctive semantics_ of historical reachability queries, which asks whether there exists a path between two nodes in a specified interval of time i.e., the query returns yes if there is at least one snapshot in the specified interval where the two nodes are connected.
@@ -7,7 +7,7 @@ We have implemented and evaluated the performance of two approaches for solving 
 
 1. **Disjunctive-BFS** = a simple yet efficient solution based on dynamic programming and detailed in the [TimeReach paper](http://openproceedings.org/2015/conf/edbt/paper-89.pdf).
 Disjunctive-BFS takes as input an evolving graph in a _version graph format_, where each pair of nodes is annotated with the union of intervals where the edge between the two nodes is valid.
-To do so, we easily implemented in EGG the serialization in the version graph format in addition to the standard RDF serialization.
+To do so, we easily implemented in **EGG** the serialization in the version graph format in addition to the standard RDF serialization.
 The code to realize this additional serialization can be found [here](https://github.com/karimalami7/EGG/blob/master/src/vgcreator.py), an example of the version graph for the social use case can be found [here](https://github.com/karimalami7/EGG/blob/master/demo/social_output/social-vg.txt), and our code for Disjunctive-BFS is available [here](https://github.com/karimalami7/EGG/blob/master/demo/system_evaluation/Dis-BFS-limited_length.py).
 
 2. **SPARQL** = our SPARQL implementation of historical reachability queries on top of [Apache Jena](https://jena.apache.org/). An example of such a SPARQL script is available [here](https://github.com/karimalami7/EGG/blob/master/demo/system_evaluation/His_Reach_social_sparql).
