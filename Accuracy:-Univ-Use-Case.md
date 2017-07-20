@@ -4,7 +4,7 @@ We present in this wiki some plots that describe EGG output of the Univ use case
 
 The plots below show the evolution of validity of Students, Professors and Courses nodes.
 
-Nodes of type *Student* are valid for three snapshots only, so we can see that after the third snapshot, number of valid nodes of type *Student* decrease.
+Nodes of type *Student* are valid for six snapshots only, so we can see that after the sixth snapshot, number of valid nodes of type *Student* decrease.
 
 ![](https://github.com/karimalami7/EGG/blob/master/demo/univ_output/byproperty/validity_Student.png)
 
