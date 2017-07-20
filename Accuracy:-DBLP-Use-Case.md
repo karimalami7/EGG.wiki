@@ -7,21 +7,23 @@ Consequently, the number of valid authors is always increasing throughout the sn
 
 ![](https://github.com/karimalami7/EGG/blob/master/demo/dblp_output/byproperty/validity_author.png)
 
-The plot below shows validity of collaboration between authors, at the beginning, there is no collaboration as no author is valid. And then vary depending on the distribution.
+The plot below shows the validity of the coauthorship relation between authors.
+At the beginning, there is no collaboration as no author is valid. 
+Throughout the snapshots, the number of valid coauthorships varies according to a given probability distribution.
 
 ![](https://github.com/karimalami7/EGG/blob/master/demo/dblp_output/byproperty/validity_coauthor.png) 
 
-The plot below shows the evolution of number of publications for every edge of type *coauthor*.
+The plot below shows the evolution of the number of publications for every edge of type *coauthor*.
 
 ![](https://github.com/karimalami7/EGG/blob/master/demo/dblp_output/byproperty/num_publi.png)
 
-The 2 plots below show the validity of nodes of type *author*.
+The plots below show the validity of two randomly-chosen nodes of type *author*.
 
 ![](https://github.com/karimalami7/EGG/blob/master/demo/dblp_output/byobject/1.png)
 
-![](https://github.com/karimalami7/EGG/blob/master/demo/dblp_output/byobject/11.png)
+![](https://github.com/karimalami7/EGG/blob/master/demo/dblp_output/byobject/9.png)
 
-The 2 plots below show the evolving properties of edges of type *coauthor*. Those edges has 2 evolving properties: validity and # of publications(num_publi)
+The plots below show the evolving properties of two randomly-chosen edges of type *coauthor*, each of them having two evolving properties: validity and # of publications (num_publi).
 
 ![](https://github.com/karimalami7/EGG/blob/master/demo/dblp_output/byobject/100.png)
 
