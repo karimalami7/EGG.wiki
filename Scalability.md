@@ -31,4 +31,4 @@ In all cases, we observe that **EGG** has a **linear time** behavior with respec
 More details about the scalability results presented on this page are available [here](https://github.com/karimalami7/EGG/tree/master/demo/scalability).
 Moreover, we provide the possibility to reproduce our scalability results by running the [scalability script](https://github.com/karimalami7/EGG/blob/master/demo/scalability/scalcalc.pl).
 
-The experimental results presented on this page have been obtained on a machine with 16 x 2.4 GHz CPU and 64 GB RAM, reporting averages over 5 runs.
+> The experimental results presented on this page have been obtained on a machine with 16 x 2.4 GHz CPU and 64 GB RAM, reporting averages over 5 runs.
