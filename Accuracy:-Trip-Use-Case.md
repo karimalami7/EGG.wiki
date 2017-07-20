@@ -1,4 +1,4 @@
-# Trip use case
+# Trip Use Case
 
 We present in this wiki some plots that describe EGG output of the trip use case. More plots are available in [Trip output repository](https://github.com/karimalami7/EGG/tree/master/demo/trip_output).
 
