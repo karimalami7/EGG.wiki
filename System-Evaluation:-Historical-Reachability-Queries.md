@@ -19,7 +19,7 @@ We have run two experiments that we have found relevant as they express differen
 1. we fix size of static graph output of gMark (100K nodes, 500K edges), fix interval size in the disjunctive historical reachability query (10 snapshots) and vary the number of snapshots.
 ![](https://github.com/karimalami7/EGG/blob/master/demo/system_evaluation/exp1.png)
 
-*  Small \# of snapshots (10): SPARQL is on average better than Disjunctive-BFS for small graphs and has less variance. 
+*  Small \# of snapshots (10): SPARQL is on average better than Disjunctive-BFS and has less variance. 
 On the other hand, Disjunctive-BFS has an important variance: its time depends on the how close are the input nodes.
 
 * Medium \# of snapshots (100): Disjunctive-BFS still has more variance, but on average is better than SPARQL.
