@@ -1,4 +1,4 @@
-# Univ use case
+# Univ Use Case
 
 We present in this wiki some plots that describe EGG output of the Univ use case. More plots are available in [Univ output repository](https://github.com/karimalami7/EGG/tree/master/demo/univ_output).
 
