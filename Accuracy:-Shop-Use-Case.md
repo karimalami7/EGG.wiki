@@ -17,7 +17,7 @@ The plots below show the evolving properties of two nodes of type *product*.
 
 ![](https://github.com/karimalami7/EGG/blob/master/demo/shop_output/byobject/0.png)
 
-![](https://github.com/karimalami7/EGG/blob/master/demo/shop_output/byobject/9.png)
+![](https://github.com/karimalami7/EGG/blob/master/demo/shop_output/byobject/2.png)
 
 The plots below show the evolving properties of two nodes of type *offer*.
 
