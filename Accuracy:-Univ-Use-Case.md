@@ -21,9 +21,3 @@ The plots below show the evolution of the validity of two randomly-chosen nodes 
 ![](https://github.com/karimalami7/EGG/blob/master/demo/univ_output/byobject/20.png)
 
 ![](https://github.com/karimalami7/EGG/blob/master/demo/univ_output/byobject/23.png)
-
-The plots below show the evolution of the validity of two randomly-chosen nodes of type *professor*.
-
-![](https://github.com/karimalami7/EGG/blob/master/demo/univ_output/byobject/11.png)
-
-![](https://github.com/karimalami7/EGG/blob/master/demo/univ_output/byobject/12.png)
