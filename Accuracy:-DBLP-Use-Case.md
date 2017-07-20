@@ -8,7 +8,7 @@ Consequently, the number of valid authors is always increasing throughout the sn
 ![](https://github.com/karimalami7/EGG/blob/master/demo/dblp_output/byproperty/validity_author.png)
 
 The plot below shows the validity of the coauthorship relation between authors.
-At the beginning, there is no collaboration as no author is valid. 
+At the beginning, there is no coauthorship as no author is valid. 
 Throughout the snapshots, the number of valid coauthorships varies according to a given probability distribution.
 
 ![](https://github.com/karimalami7/EGG/blob/master/demo/dblp_output/byproperty/validity_coauthor.png) 
