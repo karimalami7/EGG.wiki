@@ -30,7 +30,7 @@ Next, we present examples of plots showing the evolution of the properties for s
 
 ![](https://github.com/karimalami7/EGG/blob/master/demo/trip_output/byobject/10.png)
 
-![](https://github.com/karimalami7/EGG/blob/master/demo/trip_output/byobject/29.png)
+![](https://github.com/karimalami7/EGG/blob/master/demo/trip_output/byobject/16.png)
 
 * two nodes of type *city* (notice that, as specified in the configuration file, a city with weather sunny at a snapshot i cannot be rainy at snapshot i+1)
 
